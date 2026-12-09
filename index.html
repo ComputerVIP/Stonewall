@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Christopher Street, 1969 &#x2013; A Stonewall Interactive Story</title>
+  <meta name="description" content="A choose-your-own-path story set on the night of the Stonewall uprising, built from documented events and first-person accounts.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="stripe" aria-hidden="true"></div>
+  <header class="site-header">
+    <h1>Christopher Street, 1969</h1>
+    <nav aria-label="Game controls" id="controls" hidden>
+      <button type="button" id="btn-back">Back</button>
+      <button type="button" id="btn-restart">Restart</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Title screen -->
+    <section id="title-screen" class="panel" aria-labelledby="title-h">
+      <p class="kicker">An interactive story about the Stonewall uprising</p>
+      <h2 id="title-h">Friday night, June 27, 1969</h2>
+      <div id="title-figure"></div>
+      <p>You live in a small apartment in Greenwich Village, a few steps from the Stonewall Inn. Your choices tonight decide who you meet, what you see, and how the night ends.</p>
+      <p>The story follows documented events. Real people appear only where historians place them, and every word spoken by a real person is a quotation from a source. <strong>Your character, and everything your character does, is fictional.</strong></p>
+      <div class="note">
+        <p><strong>Before you start:</strong> This story deals with police raids, discrimination and violence at a level suited to a classroom. Some period language, such as &#x201c;queens,&#x201d; appears because people used it then. Insulting words in original sources are left out or replaced.</p>
+      </div>
+      <form id="start-form" autocomplete="off">
+        <label for="player-name">Your character&#x2019;s name</label>
+        <input id="player-name" name="name" type="text" maxlength="20" placeholder="Alex" aria-describedby="name-help">
+        <p id="name-help" class="help">Optional. It appears in the story and in any arrest record you end up on.</p>
+        <button type="submit" class="primary">Begin</button>
+      </form>
+      <p class="progress" id="title-progress"></p>
+    </section>
+
+    <!-- Story scene -->
+    <section id="scene" class="panel" hidden aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <details id="sources">
+      <summary>Sources and how this was made</summary>
+      <div class="sources-body">
+        <p>All quotations in this game were checked against the Wikipedia article <a href="https://en.wikipedia.org/wiki/Stonewall_riots">&#x201c;Stonewall riots,&#x201d;</a> which cites the original books, newspaper reports and interviews. Where the original wording has a slur, the game uses brackets or leaves it out.</p>
+        <ul>
+          <li>David Carter, <cite>Stonewall: The Riots That Sparked the Gay Revolution</cite> (St. Martin&#x2019;s Press, 2004)</li>
+          <li>Martin Duberman, <cite>Stonewall</cite> (Dutton, 1993)</li>
+          <li>Howard Smith and Lucian Truscott IV, reports in <cite>The Village Voice</cite>, July 3, 1969</li>
+          <li>NBC News, <a href="https://www.nbcnews.com/feature/nbc-out/stonewall-police-records-shed-new-light-1969-uprising-n1022251">&#x201C;Stonewall police records shed new light on 1969 uprising&#x201D;</a> (2019), which reports on the NYPD complaint reports from the night of the raid</li>
+          <li>National Park Service, <a href="https://www.nps.gov/ston/index.htm">Stonewall National Monument</a></li>
+          <li>Stonewall Uprising interview collection, American Archive of Public Broadcasting</li>
+        </ul>
+        <p>Pictures come from Wikimedia Commons and are public domain or openly licensed. The credit, license and a link to the original page appear under each picture. Some are modern photos or artwork, and the captions say so. Two pictures were cropped: the leaflet is cut down to its headline and demands, and the Marsha P. Johnson image is an artist&#x2019;s drawing.</p>
+        <p>Details that are not documented, such as your character&#x2019;s thoughts and the order of your meetings, are invented for the story.</p>
+        <p>This was made for a Political Sciences presentation of the Stonewall Inn riots in 1969. Please treat these topics with respect.</p>
+        <p>Made by Vincent Johnson, with help from Kiro</p>
+      </div>
+    </details>
+  </footer>
+
+  <script src="js/story.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
